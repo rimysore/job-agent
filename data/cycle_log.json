@@ -583,5 +583,14 @@
     "apps_queued": 2,
     "recruiters_found": 0,
     "drafts_created": 0
+  },
+  {
+    "started_at": "2026-12-28T08:26:11.762722+00:00",
+    "completed_at": "2026-12-28T08:26:28.748018+00:00",
+    "jobs_found": 2,
+    "jobs_relevant": 0,
+    "apps_queued": 0,
+    "recruiters_found": 0,
+    "drafts_created": 0
   }
 ]
